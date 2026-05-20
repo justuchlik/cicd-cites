@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Pipeline Quotes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      height: 100vh;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+    }
+    #quote {
+      font-size: 24px;
+      text-align: center;
+      max-width: 600px;
+    }
+  </style>
+</head>
+<body>
+  <div id="quote"></div>
+
+  <script>
+    const quotes = [
+    "No green, no sleep.",
+    "Friends don’t leave pipelines red.",
+    "Green before goodbye.",
+    "The pipeline remembers.",
+    "Commit hard. Monitor harder.",
+    "A red pipeline is a team event.",
+    "You build it, you babysit it.",
+    "Deploy and pray is not a strategy.",
+    "Broken at 6, chaos at 9.",
+    "Pipelines deserve closure too.",
+    "Last one out checks the pipeline.",
+    "Red pipeline, red flag.",
+    "CI/CD: Continuous Integration, Continuous Investigation.",
+    "Keep calm and watch the pipeline.",
+    "What happens after push matters.",
+    "If it’s red at night, ops takes flight.",
+    "No unfinished builds.",
+    "The build never sleeps.",
+    "Your merge request has consequences.",
+    "Every red build creates a morning meeting.",
+    "A green pipeline is self-care.",
+    "Push responsibly.",
+    "Nightly builds remember everything.",
+    "Pipeline karma is real.",
+    "One broken test, endless Slack messages.",
+    "Leave only green behind.",
+    "The CI gods are watching.",
+    "Yesterday’s red is today’s incident.",
+    "A failing build is still a notification.",
+    "Silence is suspicious after deployment.",
+    "Merge now, regret later.",
+    "Pipelines are temporary. Screenshots are forever.",
+    "Test locally. Cry globally.",
+    "Build failures are a lifestyle choice.",
+    "The branch was clean until someone touched it.",
+    "Production is the real test environment.",
+    "Hope is not a rollback strategy.",
+    "Trust the pipeline. Fear the pipeline.",
+    "Every flaky test has a defender.",
+    "Works on my machine is not a deployment strategy.",
+    "One does not simply ignore CI.",
+    "The pipeline saw what happened.",
+    "Green builds build trust.",
+    "Nothing good happens after a Friday deploy.",
+    "A passing test is a beautiful thing.",
+    "The logs know the truth.",
+    "Monitor first, log later.",
+    "Pipelines hate surprises.",
+    "There is no hiding from CI.",
+    "If Jenkins is sad, everyone is sad.",
+    "Red builds age the team.",
+    "A green dashboard brings inner peace.",
+    "No ticket survives contact with production.",
+    "Your commit entered the danger zone.",
+    "Someone will check the logs eventually.",
+    "A rollback a day keeps management away.",
+    "Git push origin responsibility.",
+    "Every deploy starts optimistic.",
+    "Build fast. Fail faster.",
+    "The pipeline is judging silently.",
+    "Continuous deployment, continuous anxiety.",
+    "Every merge is a leap of faith.",
+    "The branch looked stable yesterday.",
+    "Red today, retro tomorrow.",
+    "Pipelines never forget.",
+    "A broken build ruins remote work vibes.",
+    "The tests are not optional decorations.",
+    "CI is just automated trust issues.",
+    "Nobody notices green builds. Everybody notices red ones.",
+    "There are no small production issues.",
+    "A failing stage is still a stage.",
+    "Code never lies. Pipelines expose it.",
+    "Every timeout tells a story.",
+    "A green checkmark feels expensive.",
+    "One more hotfix won’t hurt.",
+    "Debugging: modern archaeology.",
+    "Your future self hates this commit.",
+    "Pipelines run on fear and YAML.",
+    "The logs are calling.",
+    "Broken builds travel fast.",
+    "Every engineer becomes ops eventually.",
+    "Tests passed accidentally again.",
+    "Merge carefully. Sleep peacefully.",
+    "A stable release is mostly luck.",
+    "No pipeline, no panic.",
+    "The deploy button demands sacrifice.",
+    "Everything was fine before the last commit.",
+    "A green build before sunset.",
+    "The sprint ends. The incidents begin.",
+    "CI never blinks.",
+    "Pipeline status determines team mood.",
+    "A flaky test is a hidden boss fight.",
+    "Push to main. Face the consequences.",
+    "The dashboard knows who did it.",
+    "Green is just temporary success.",
+    "Every bug starts as confidence.",
+    "YAML: whitespace-powered anxiety.",
+    "No alert means temporary happiness.",
+    "The build failed successfully.",
+    "Nobody trusts the one skipped test.",
+    "Continuous integration, discrete panic.",
+    "Pipelines and coffee keep the team alive.",
+    "A deploy without monitoring is optimism.",
+    "The commit was small. The impact was not.",
+    "Green pipelines create peaceful mornings.",
+    "Every red build begins with confidence."
+    ];
+
+    const pick = () =>
+      quotes[Math.floor(Math.random() * quotes.length)];
+
+    document.getElementById("quote").innerText = pick();
+  </script>
+</body>
+</html>
